@@ -1,0 +1,61 @@
+{
+    "Fov_Size": 230,
+    "Confidence": 75,
+    "Strength": 220,
+    "ADS_Strength": 225,
+    "Aim_Bone": "Head",
+    "Mouse_Movement": "Default",
+    "Humanization": "Default",
+    "Aimbot": true,
+    "Norecoil_senstivity": 1,
+    "Keybind": 164,
+    "Backup_Keybind": 2,
+    "Overlay": true,
+    "Fov": false,
+    "Box": true,
+    "Box_Type": "Filled",
+    "Point": true,
+    "Line": true,
+    "Menu_Keybind": 45,
+    "Roundness": 20,
+    "Outline_Thickness": 3,
+    "Fov_Thickness": 2,
+    "Box_Thickness": 3,
+    "Line_Thickness": 1,
+    "Point_Thickness": 1,
+    "Fov_Outline": false,
+    "Box_Outline": true,
+    "Line_Outline": false,
+    "Point_Outline": false,
+    "Fov_color": [
+        95,
+        255,
+        9,
+        255
+    ],
+    "Box_color": [
+        84,
+        120,
+        238,
+        255
+    ],
+    "Line_color": [
+        227,
+        124,
+        255,
+        255
+    ],
+    "Point_color": [
+        157,
+        242,
+        28,
+        255
+    ],
+    "Gui_color": [
+        255,
+        215,
+        0,
+        255
+    ],
+    "AI_Model": "model.pt"
+}
